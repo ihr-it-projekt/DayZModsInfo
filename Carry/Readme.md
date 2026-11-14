@@ -29,8 +29,10 @@ See also [here](../The%20Mod%20Base/README.md)
 
 [TBCarryGlobalConfig.md](TBCarryGlobalConfig.md)
 
+[Bodybag opening logs (Logger.json)](Logger.md)
+
 ### Item Class name
-- TBCPlayerBaseBodyBag
+- TBCPlayerBaseBodyBack (i know it is spelled wrong)
 
 ### Optional compatibility add-ons
 

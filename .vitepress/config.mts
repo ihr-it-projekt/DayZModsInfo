@@ -83,6 +83,7 @@ export default defineConfig({
                   {
                     text: 'Configs', collapsed: true, items: [
                       { text: 'TBCarryGlobalConfig', link: '/Carry/TBCarryGlobalConfig.md' },
+                      { text: 'Logger', link: '/Carry/Logger.md' },
                     ]
                   }
                 ]
