@@ -4,7 +4,7 @@ File is located in `YourDayZServerProfileFolder\TBMods\Config\Global`
 
 ````json lines
 {
-  "version": "18", // never change this, internal version number
+  "version": "19", // never change this, internal version number
   "admins": {
     "Add here Steam ID Or DayZ ID": {
       "configAdmin": 0, // 0 = off 1 = on | full access to TBLib administration menu (reputation, permissions, premium, currency)
@@ -23,6 +23,7 @@ File is located in `YourDayZServerProfileFolder\TBMods\Config\Global`
       "survivorLuck": 0, // 0 = off 1 = on | is admin for survivor luck mod 
       "staticLightsAdmin": 0, // 0 = off 1 = on | is admin in static lights
       "vehicleLockSystem": 0, // 0 = off 1 = on | is admin in car lock system
+      "adventCalendarAdmin": 0, // 0 = off 1 = on | is admin in advent calendar mod
       "notes": "This field can be used for any note" // Free text field, for example an admin name
     },
     "7656119813296317725": {
@@ -42,6 +43,7 @@ File is located in `YourDayZServerProfileFolder\TBMods\Config\Global`
       "survivorLuck": 1,
       "staticLightsAdmin": 1,
       "vehicleLockSystem": 1,
+      "adventCalendarAdmin": 1,
       "notes": "This field can be used for any note"
     }
   }
@@ -54,7 +56,7 @@ TBLib provides a unified in-game administration menu accessible on any `TBLIBBas
 
 - **`configAdmin`**: Grants full access to all sections of the Admin Menu:
   - **Reputation**: View and modify shared player reputation points.
-  - **Admin config**: Toggle all 16 admin permissions per player with live checkboxes.
+  - **Admin config**: Toggle all 17 admin permissions per player with live checkboxes.
   - **Premium users**: View, extend (+30 days, custom days) and revoke premium roles per mod or globally.
   - **Currency config**: Configure currencies, banking integrations (LBMaster ATM / DC Banking), and item values.
 - **`reputationAdmin`**: Grants access only to the **Reputation** section.

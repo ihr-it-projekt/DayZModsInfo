@@ -12,6 +12,11 @@ Welcome to The Buster Mods documentation! Here you'll find comprehensive guides 
 
 ### 🎮 Core Mods
 
+#### [TBAdventCalendar](TBAdventCalendar/Readme.md)
+Festive 24-door Advent Calendar mod with 3D item previews, weighted reward sets, catch-up rules, and an in-game admin panel.
+- **Features**: 24 configurable doors, server-authoritative date checks, mystery/preview modes, completion bonus, live admin config & player management
+- **Configs**: AdventCalendarConfig, Logger (CSV & Discord Webhooks)
+
 #### [BasicNeeds](BasicNeeds/Readme.md)
 Advanced survival mechanics including body zones, diseases, washing machines, and dryers.
 - **Features**: Body zone management, disease system, washing/drying mechanics

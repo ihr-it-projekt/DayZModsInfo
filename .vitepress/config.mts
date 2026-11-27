@@ -42,6 +42,17 @@ export default defineConfig({
           {
             text: 'Mods', link: '/The Mod Base/README.md', collapsed: false, items: [
               {
+                text: 'AdventCalendar', link: '/TBAdventCalendar/Readme.md', collapsed: true, items: [
+                  { text: 'AdminMenu', link: '/TBAdventCalendar/AdminMenu.md' },
+                  {
+                    text: 'Configs', collapsed: true, items: [
+                      { text: 'AdventCalendarConfig', link: '/TBAdventCalendar/Configs/AdventCalendarConfig.md' },
+                      { text: 'Logger', link: '/TBAdventCalendar/Configs/Logger.md' },
+                    ]
+                  }
+                ]
+              },
+              {
                 text: 'BasicNeeds', link: '/BasicNeeds/Readme.md', collapsed: true, items: [
                   { text: 'FAQ', link: '/BasicNeeds/FAQ.md' },
                   { text: 'Types', link: '/BasicNeeds/Types.md' },
