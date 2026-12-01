@@ -7,6 +7,8 @@ If the configured `currencyType` is missing or not defined in `CurrencyConfig.js
 
 Lifetime extensions use `default`.
 
+When `StallConfigs.json` is generated freshly, all 34 stall kits (`TBSHMStand_01_Kit`–`04_Kit`, 10 decorated medieval stalls, 11 empty medieval stalls, and 9 market tables) are automatically included. See [**`Types.md`**](../Types.md) for the complete list of available kit types and screenshots.
+
 ```json lines
 {
   "version": "6", // Never touch this value. It is needed internally
