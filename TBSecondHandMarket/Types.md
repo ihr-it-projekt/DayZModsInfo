@@ -65,7 +65,7 @@ Can be bought at the Market Stall Dealer.
 
 ### Medieval Decorated Stalls
 - TBSHMStand_Armor ![Stand_Armor.jpg](img/Stand_Armor.jpg)
-- TBSHMStand_Blacksmith ![Stand_Blacksmith.jpg](img/Stand_Blacksmith.jpg)
+- TBSHMStand_Blacksmith
 - TBSHMStand_Bread ![Stand_Bread.jpg](img/Stand_Bread.jpg)
 - TBSHMStand_Fish ![Stand_Fish.jpg](img/Stand_Fish.jpg)
 - TBSHMStand_Meat_01 ![Stand_Meat_01.jpg](img/Stand_Meat_01.jpg)
@@ -111,7 +111,7 @@ Positions must be configured in the [**`DealerPoints.json`**](./Configs/DealerPo
 
 ### Medieval Decorated Global Stalls
 - TBSHMGlobalStall_Armor ![Stand_Armor.jpg](img/Stand_Armor.jpg)
-- TBSHMGlobalStall_Blacksmith ![Stand_Blacksmith.jpg](img/Stand_Blacksmith.jpg)
+- TBSHMGlobalStall_Blacksmith
 - TBSHMGlobalStall_Bread ![Stand_Bread.jpg](img/Stand_Bread.jpg)
 - TBSHMGlobalStall_Fish ![Stand_Fish.jpg](img/Stand_Fish.jpg)
 - TBSHMGlobalStall_Meat_01 ![Stand_Meat_01.jpg](img/Stand_Meat_01.jpg)
