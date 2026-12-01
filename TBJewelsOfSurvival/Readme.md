@@ -33,6 +33,7 @@ See also [here](../The%20Mod%20Base/README.md)
 
 ### Configuration Options
 - A wide range of configuration possibilities.
+- **All rings are freely configurable by the server admin**: every single ring (all 20 ring types across 3 levels = 60 variants) can be freely configured with any combination of all 25 effects/skills (`JewelsConfig.json`), individually enabled or disabled (`RingEnableConfig.json`), given custom crafting recipes (`AnvilConfig.json`), recovery cooldowns (`JewelRecoveryConfig.json`), and reputation rewards/requirements (`ReputationConfig.json`).
 - Config files will automatically be created on the first server start.
 
 ### Types
@@ -42,14 +43,27 @@ See also [here](../The%20Mod%20Base/README.md)
 - [Effects & Skills Reference](Effects.md)
 - [Reputation System & Requirements](Configs/ReputationConfig.md)
 
-#### Rings
+#### Rings (20 Types × 3 Levels — All Freely Configurable)
+- [Rings of Air](Rings/TBJOFRingOfAir.md)
 - [Rings of Attack](Rings/TBJOFRingOfAttack.md)
 - [Rings of Defense](Rings/TBJOFRingOfDefense.md)
+- [Rings of Depths](Rings/TBJOFRingOfDepths.md)
+- [Rings of Destiny](Rings/TBJOFRingOfDestiny.md)
 - [Rings of DragonBlood](Rings/TBJOFRingOfDragonBlood.md)
+- [Rings of Eagle Eye](Rings/TBJOFRingOfEagleEye.md)
+- [Rings of Ember](Rings/TBJOFRingOfEmber.md)
+- [Rings of Fire](Rings/TBJOFRingOfFire.md)
+- [Rings of Forge](Rings/TBJOFRingOfForge.md)
+- [Rings of Fury](Rings/TBJOFRingOfFury.md)
 - [Rings of Life](Rings/TBJOFRingOfLife.md)
+- [Rings of Nature](Rings/TBJOFRingOfNature.md)
 - [Rings of Owl](Rings/TBJOFRingOfOwl.md)
 - [Rings of Perseverance](Rings/TBJOFRingOfPerseverance.md)
-- [Rings of Eagle Eye](Rings/TBJOFRingOfEagleEye.md)
+- [Rings of Shadow](Rings/TBJOFRingOfShadow.md)
+- [Rings of Stone](Rings/TBJOFRingOfStone.md)
+- [Rings of Titan](Rings/TBJOFRingOfTitan.md)
+- [Rings of Valor](Rings/TBJOFRingOfValor.md)
+- [Rings of Water](Rings/TBJOFRingOfWater.md)
 
 ## Configuration
 Only examples are shown here. The generated configs may contain more items, all of which are described below.

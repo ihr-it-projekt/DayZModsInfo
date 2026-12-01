@@ -208,13 +208,26 @@ export default defineConfig({
                   { text: 'Types', link: '/TBJewelsOfSurvival/Types.md' },
                   {
                     text: 'Rings', collapsed: true, items: [
+                      { text: 'TBJOFRingOfAir', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfAir.md' },
                       { text: 'TBJOFRingOfAttack', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfAttack.md' },
                       { text: 'TBJOFRingOfDefense', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfDefense.md' },
+                      { text: 'TBJOFRingOfDepths', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfDepths.md' },
+                      { text: 'TBJOFRingOfDestiny', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfDestiny.md' },
                       { text: 'TBJOFRingOfDragonBlood', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfDragonBlood.md' },
                       { text: 'TBJOFRingOfEagleEye', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfEagleEye.md' },
+                      { text: 'TBJOFRingOfEmber', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfEmber.md' },
+                      { text: 'TBJOFRingOfFire', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfFire.md' },
+                      { text: 'TBJOFRingOfForge', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfForge.md' },
+                      { text: 'TBJOFRingOfFury', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfFury.md' },
                       { text: 'TBJOFRingOfLife', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfLife.md' },
+                      { text: 'TBJOFRingOfNature', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfNature.md' },
                       { text: 'TBJOFRingOfOwl', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfOwl.md' },
                       { text: 'TBJOFRingOfPerseverance', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfPerseverance.md' },
+                      { text: 'TBJOFRingOfShadow', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfShadow.md' },
+                      { text: 'TBJOFRingOfStone', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfStone.md' },
+                      { text: 'TBJOFRingOfTitan', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfTitan.md' },
+                      { text: 'TBJOFRingOfValor', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfValor.md' },
+                      { text: 'TBJOFRingOfWater', link: '/TBJewelsOfSurvival/Rings/TBJOFRingOfWater.md' },
                     ]
                   },
                   {
