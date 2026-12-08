@@ -12,6 +12,7 @@ TBVehicleLockSystem is a vehicle ownership, anti-theft, and vehicle-management m
 - **Pack & unpack** - pack vehicles for storage or transport, with blacklisted areas where unpacking is not allowed.
 - **Vehicle flip** - put tilted cars, motorbikes and boats upright from the context menu, with configurable timing, key access and collision checks. Admins can flip vehicles instantly.
 - **Leave vehicle** - exit from the context menu, automatically opening the seat's door when possible and preserving vanilla jump-out behavior and damage while moving.
+- **Close all doors** - close all open doors (including hood and trunk) of a car at once from the context menu, both from outside and inside the vehicle; available to anyone while unlocked (key holders only when locked) and only shown while at least one attached door is open.
 - **Purchasable extensions** - Alarm System, Discord Raid Alert, Discord Short Circuit Alert, and Pack Vehicle, priced globally or per vehicle type.
 - **Discord & in-game logging** - separate log channels for General, Raid Actions, Admin, and Key actions.
 - **Admin oversight** - admins can remove ownership, flip vehicles, and audit key-access, ownership and vehicle-flip actions.
