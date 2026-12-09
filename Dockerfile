@@ -1,4 +1,4 @@
-FROM node:24.22.2-alpine3.24 AS build-stage
+FROM --platform=$BUILDPLATFORM node:24.22.2-alpine3.24 AS build-stage
 
 WORKDIR /app
 
