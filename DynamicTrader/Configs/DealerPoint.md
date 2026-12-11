@@ -10,6 +10,9 @@ Example `Weapon Trader.json`:
 {
     "uniqueName": "Weapon Trader Cherno", // unique name of the trader, will only use internal or in admin menus
     "version": "7", // Never touch this value. It is needed internally
+    "categoryIcons": { // Optional custom category icons (category name -> icon path). Configurable in-game via the Category menu when the optional TBIcons mod is loaded
+        "Assault Rifles": "TBIcons/icons/weapon.paa"
+    },
     "displayName": "Weapon Trader", // Display name of the trader, will be visible to players
     "sellTax": 0.10, // Tax for selling items. Range from 1 - 0  | 1 = 100% | 0 = 0%
     "acceptOnlyCash": 0, // Accept only cash from now on; if 1, it will not accept items as payment
@@ -64,7 +67,17 @@ Example `Weapon Trader.json`:
             "useExactPosition": 0, // Use exact position; if 0, it will be placed automatically on the ground
             "name": "Cherno", // Name of the trader position, this name will appear in the notification
             "enableNotification": 1, // Enable notification if trader change the position
-            "showNameInNotification": 0 // Enable/disable showing the position name in the notification
+            "showNameInNotification": 0, // Enable/disable showing the position name in the notification
+            "vehicleSpawnPosition": [ // Optional dedicated spawn coordinates for purchased vehicles at this position (0, 0, 0 uses player position)
+                0.0,
+                0.0,
+                0.0
+            ],
+            "vehicleSpawnOrientation": [ // Optional orientation for purchased vehicles at this position
+                0.0,
+                0.0,
+                0.0
+            ]
         }
     ],
     "useExactPosition": 1, // deprecated will removed in future versions
@@ -117,7 +130,17 @@ Example `Weapon Trader.json`:
         "useExactPosition": 1,
         "name": "Airfield",
         "enableNotification": 0,
-        "showNameInNotification": 0
+        "showNameInNotification": 0,
+        "vehicleSpawnPosition": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "vehicleSpawnOrientation": [
+            0.0,
+            0.0,
+            0.0
+        ]
     },
     "nextMoveTime": { // Next scheduled movement time (auto-managed, do not modify manually)
         "year": 2026,

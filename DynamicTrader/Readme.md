@@ -31,15 +31,14 @@ See also [here](../The%20Mod%20Base/README.md)
 - [DealerPoints.json](./Configs/DealerPoints.md)
 - [DealerPoint.json](./Configs/DealerPoint.md)
 - [Logger.json](./Configs/Logger.md)
+- [SafeZoneCleanUp.json](./Configs/SafeZoneCleanUp.md)
 - [TraderItemConfigs.json](./Configs/TraderItemConfigs.md)
 - [TraderItemCategoryOrder.json](./Configs/TraderItemCategorieOrder.md)
 - [Types.md](./Types.md)
 
-## Types
-See also [here](Types.md)
-
-## Better Vending Machines
-See also [here](./Configs/BetterVendingMaschines.md)
+## Optional Mods
+- **TBIcons**: If loaded, allows assigning custom icons to trader categories via a searchable icon picker in the in-game Category menu.
+- **Better Vending Machines**: See also [here](./Configs/BetterVendingMaschines.md)
 
 ## Config Converters
 See [here](./Converter/Converter.md)
