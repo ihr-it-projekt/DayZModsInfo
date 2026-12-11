@@ -38,8 +38,10 @@ When a hotel is created for the first time, rooms inherit your `GlobalConfig.jso
     "expiryReminderHours": 12, // Login warning threshold in hours (0 = disabled)
     "showTenantNameToOthers": 0, // 0 = Hide tenant name from non-admin players, 1 = Show tenant name
     "lobbyMusicEnabled": 0, // 0 = disabled, 1 = Play seamless music loop from the 4 lobby ceiling speakers
-    "lobbyMusicTrack": "lobby_velvet_jazz", // Loop track ID: lobby_velvet_jazz, lobby_evening_piano, lobby_retro_bossa, lobby_midnight_ambient
+    "lobbyMusicTrack": "lobby_velvet_jazz", // Track ID: lobby_velvet_jazz, lobby_evening_piano, lobby_retro_bossa, lobby_midnight_ambient, or lobby_playlist
     "lobbyMusicVolume": 50, // 0..100 ceiling speaker playback volume (%)
+    "rooftopSignFlicker": 1, // 1 = Subtle vintage neon flicker on rooftop "ОТЕЛЬ" sign, 0 = steady lighting
+    "welcomeChocolateOnBooking": 1, // 1 = Spawn a complimentary ZagorkyChocolate on the bed pillow when a room is booked (exempt from floor cleanup)
     "npcConfig": {
         "enabled": 0, // 0 = disabled, 1 = spawn client-local reception NPC at this hotel
         "voiceEnabled": 1, // 1 = NPC speaks in client's DayZ language on room entry & interaction (0 = muted)
@@ -60,8 +62,10 @@ When a hotel is created for the first time, rooms inherit your `GlobalConfig.jso
         "charType": "SurvivorM_Mirek", // DayZ character class name (empty uses first available character)
         "localPos": [3.45, 0.45, -1.25], // Hotel-local offset [X, Y, Z] (default stands behind reception counter)
         "localYaw": 180.0, // Hotel-local facing yaw in degrees
+        "attachmentsCustomized": 0, // 0 = applies default receptionist suit when attachments are empty, 1 = uses custom slot list below
         "attachments": { // Slot-to-classname mapping (Headgear, Mask, Eyewear, Body, Vest, Gloves, Armband, Hips, Legs, Feet, Back, Shoulder, Melee)
-            "Body": "Shirt_BlueCheck",
+            "Eyewear": "ThinFramesGlasses",
+            "Body": "ManSuit_Black",
             "Legs": "SlacksPants_Black",
             "Feet": "DressShoes_Black"
         }

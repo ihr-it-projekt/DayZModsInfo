@@ -70,6 +70,8 @@ Configure rules specific to the active hotel building (`TBMods\Config\TBHotel\Ho
   - `Door Auto-Close System` + `Auto-Close Delay (Seconds)`.
   - `Anti-Stash (Block Crates/Tents in Rooms)`.
   - `Show Tenant Name to Others`: Controls whether non-admin players see who rented another player's room.
+  - `Neon Sign Flicker`: Toggles subtle vintage neon flickering on the rooftop **"ОТЕЛЬ"** sign (`rooftopSignFlicker`).
+  - `Welcome Chocolate on Booking`: Toggles spawning a complimentary `ZagorkyChocolate` flat on the bed pillow when a room is rented (`welcomeChocolateOnBooking`, automatically exempt from room floor-item cleanup).
 - **Actions**: **Save Hotel Settings**, **Reload Config from Disk** (hot-reloads JSON changes without server restart), **Adjust position / height** (reopens setup camera), and the **Danger Zone — Delete / Dismantle Hotel** (removes building, config, leases, and wardrobes with optional kit return).
 
 ---
@@ -103,6 +105,7 @@ Spawn and customize an optional **Reception NPC** per hotel directly in-game (sa
   - Plays `10` custom hotel voice lines (`5` spoken automatically when a player enters the NPC's room + `5` spoken when interacting directly with the NPC) across all `13` DayZ languages (`english`, `german`, `chinesesimp`, `chinese`, `russian`, `czech`, `polish`, `hungarian`, `italian`, `spanish`, `french`, `portuguese`, `japanese`) in both male and female voices.
 - **Character & Live 3D Preview**: Cycle through all available DayZ character models with a rotatable live 3D `PlayerPreviewWidget`.
 - **Clothing & Gear (13 Inventory Slots)**:
+  - New hotels start the NPC in a formal default receptionist outfit (`ManSuit_Black`, `SlacksPants_Black`, `DressShoes_Black`, `ThinFramesGlasses`) until customized.
   - Browse any vanilla or modded clothing/weapon item per slot (`Headgear`, `Mask`, `Eyewear`, `Body`, `Vest`, `Gloves`, `Armband`, `Hips`, `Legs`, `Feet`, `Back`, `Shoulder`, `Melee`) with live search and 3D item previews.
   - Or click **Copy My Clothes** to transfer your admin character's current outfit onto the NPC in one click (or **Clear** to reset all slots).
 - **Hotel-Local Position & Yaw**:
@@ -137,6 +140,7 @@ Configure background music played exclusively in the ground-floor lobby for each
   - **Evening Piano Reverie** (`0:48`, 80 BPM): Intimate felt grand piano arpeggios with soft warm strings.
   - **Chernarus Retro Bossa** (`0:42`, 92 BPM): Gentle Soviet hotel bossa nova with vibraphone & Rhodes.
   - **Midnight Hearth Ambient** (`0:51`, 75 BPM): Tranquil analog pads, deep warm drone & delicate celesta chimes.
+  - **All 4 Tracks Rotating (Playlist)** (`3:06`): Automatically rotates smoothly through all 4 lobby compositions in sequence.
 - **Live Track Preview**: Click the play button on any track to audition it directly inside the Admin Menu at your selected volume.
 - **Acoustic Floor Isolation**: Audio emits from `4` physical PA speakers mounted to the lobby ceiling (`lobby_speaker_1..4`) and is strictly muted in all 1st and 2nd floor guest rooms above.
 
