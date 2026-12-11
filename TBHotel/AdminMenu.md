@@ -124,3 +124,20 @@ Manage all Reception NPC voice lines per hotel in the dedicated Sound Manager (s
   - Click any line card to enable/disable it individually, or click **Toggle All** to enable/disable all `10` lines at once.
 - **Multi-Language Preview Player**: Switch **Preview Language** across all `13` DayZ languages and click the cyan play icon on any sound card to listen to that exact voice line immediately.
 
+---
+
+## Tab 7 – Lobby Music & Ceiling Speakers
+
+Configure background music played exclusively in the ground-floor lobby for each hotel (saved inside `Hotels/<LocationName>.json`):
+
+- **Master Toggle (`Lobby Music: ON / OFF`)**: Enable or disable lobby music live without restarting the server.
+- **Ceiling Speaker Volume (`0–100%`)**: Fine-tune playback volume via slider or quick `-10%`, `-5%`, `+5%`, `+10%` step buttons.
+- **4 Original Seamless Music Loops**:
+  - **Velvet Lounge Jazz** (`0:45`, 86 BPM): Warm electric piano chords, walking upright bass & soft jazz brushes.
+  - **Evening Piano Reverie** (`0:48`, 80 BPM): Intimate felt grand piano arpeggios with soft warm strings.
+  - **Chernarus Retro Bossa** (`0:42`, 92 BPM): Gentle Soviet hotel bossa nova with vibraphone & Rhodes.
+  - **Midnight Hearth Ambient** (`0:51`, 75 BPM): Tranquil analog pads, deep warm drone & delicate celesta chimes.
+- **Live Track Preview**: Click the play button on any track to audition it directly inside the Admin Menu at your selected volume.
+- **Acoustic Floor Isolation**: Audio emits from `4` physical PA speakers mounted to the lobby ceiling (`lobby_speaker_1..4`) and is strictly muted in all 1st and 2nd floor guest rooms above.
+
+

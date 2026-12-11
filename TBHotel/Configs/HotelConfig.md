@@ -37,6 +37,9 @@ When a hotel is created for the first time, rooms inherit your `GlobalConfig.jso
     "publicLightsMode": 0, // 0 = Automatic dusk/night, 1 = Always on, 2 = Always off
     "expiryReminderHours": 12, // Login warning threshold in hours (0 = disabled)
     "showTenantNameToOthers": 0, // 0 = Hide tenant name from non-admin players, 1 = Show tenant name
+    "lobbyMusicEnabled": 0, // 0 = disabled, 1 = Play seamless music loop from the 4 lobby ceiling speakers
+    "lobbyMusicTrack": "lobby_velvet_jazz", // Loop track ID: lobby_velvet_jazz, lobby_evening_piano, lobby_retro_bossa, lobby_midnight_ambient
+    "lobbyMusicVolume": 50, // 0..100 ceiling speaker playback volume (%)
     "npcConfig": {
         "enabled": 0, // 0 = disabled, 1 = spawn client-local reception NPC at this hotel
         "voiceEnabled": 1, // 1 = NPC speaks in client's DayZ language on room entry & interaction (0 = muted)
@@ -82,5 +85,5 @@ When a hotel is created for the first time, rooms inherit your `GlobalConfig.jso
 ```
 
 ::: info Live Editing & Hot Reload
-All settings in `Hotels\<LocationName>.json` can be edited directly in-game via the Lobby Cash Register (**Tab 1** for rooms, **Tab 2** for hotel settings, **Tab 5** for the Reception NPC, **Tab 6** for NPC Voices & Sounds), or edited on disk and reloaded live using **Reload Config from Disk**.
+All settings in `Hotels\<LocationName>.json` can be edited directly in-game via the Lobby Cash Register (**Tab 1** for rooms, **Tab 2** for hotel settings, **Tab 5** for the Reception NPC, **Tab 6** for NPC Voices & Sounds, **Tab 7** for Lobby Music), or edited on disk and reloaded live using **Reload Config from Disk**.
 :::
