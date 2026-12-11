@@ -107,7 +107,7 @@ Spawn and customize an optional **Reception NPC** per hotel directly in-game (sa
 - **Clothing & Gear (13 Inventory Slots)**:
   - New hotels start the NPC in a formal default receptionist outfit (`ManSuit_Black`, `SlacksPants_Black`, `DressShoes_Black`, `ThinFramesGlasses`) until customized.
   - Browse any vanilla or modded clothing/weapon item per slot (`Headgear`, `Mask`, `Eyewear`, `Body`, `Vest`, `Gloves`, `Armband`, `Hips`, `Legs`, `Feet`, `Back`, `Shoulder`, `Melee`) with live search and 3D item previews.
-  - Or click **Copy My Clothes** to transfer your admin character's current outfit onto the NPC in one click (or **Clear** to reset all slots).
+  - Or click **Copy My Clothes** to transfer your admin character's current outfit onto the NPC in one click, **Default Outfit** to restore the standard receptionist suit, or **Clear** to remove all equipped slots.
 - **Hotel-Local Position & Yaw**:
   - Fine-tune local coordinates (`X / Y / Z`) and facing angle (`Yaw °`) relative to the hotel building.
   - Click **My Position** to place the NPC cleanly at your character's current position and facing direction, or **Reception** to reset to the default counter spot.
