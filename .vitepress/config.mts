@@ -203,6 +203,19 @@ export default defineConfig({
                 ]
               },
               {
+                text: 'Hotel', link: '/TBHotel/Readme.md', collapsed: true, items: [
+                  { text: 'AdminMenu', link: '/TBHotel/AdminMenu.md' },
+                  { text: 'Types', link: '/TBHotel/Types.md' },
+                  {
+                    text: 'Configs', collapsed: true, items: [
+                      { text: 'GlobalConfig', link: '/TBHotel/Configs/GlobalConfig.md' },
+                      { text: 'HotelConfig', link: '/TBHotel/Configs/HotelConfig.md' },
+                      { text: 'Logger', link: '/TBHotel/Configs/Logger.md' },
+                    ]
+                  }
+                ]
+              },
+              {
                 text: 'JewelsOfSurvival', link: '/TBJewelsOfSurvival/Readme.md', collapsed: true, items: [
                   { text: 'Effects', link: '/TBJewelsOfSurvival/Effects.md' },
                   { text: 'Types', link: '/TBJewelsOfSurvival/Types.md' },

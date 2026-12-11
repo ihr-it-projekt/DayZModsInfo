@@ -37,6 +37,11 @@ Complete real estate system for property ownership and management.
 - **Features**: House ownership, property management, raid protection
 - **Configs**: House definitions, spawn points, raid configurations
 
+#### [TBHotel](TBHotel/Readme.md)
+Walkable 3-story hotel & multi-currency room rental system (`Land_TB_Hotel`) with virtual wardrobes, individual lighting consoles, and full in-game setup/admin UI.
+- **Features**: 15 rentable rooms + communal bath, exterior camera kit placement, virtual storage, 2D floor plan UI, unpickable doors + Guest Pass, day/night & room lamp controls, Discord test buttons
+- **Configs**: GlobalConfig (defaults & Logger), per-hotel location configs (`Hotels/<LocationName>.json`), Types
+
 #### [TBCarDealer](TBCarDealer/Readme.md)
 Advanced car dealership system with configurable vehicles and pricing.
 - **Features**: Vehicle dealerships, car customization, pricing system
