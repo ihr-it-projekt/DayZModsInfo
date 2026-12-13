@@ -3,7 +3,8 @@
 ## Placement Kit & Building Class Names
 
 - `TBHotelKit`: Placeable admin kit (`inventory_base`, `4x4` item size) used to deploy a new `Land_TB_Hotel` building with mouse-wheel rotation and the post-placement Setup Camera menu.
-- `Land_TB_Hotel`: The custom 3-story hotel building class (`HouseNoDestruct`) containing `33` individually hinged doors (`Doors1`–`Doors33`), `15` rentable rooms, communal washroom `207`, lobby reception/overview points, virtual wardrobes, and `93` light memory points.
+- `Land_TB_Hotel`: The custom 3-story hotel building class (`HouseNoDestruct`) containing `33` individually hinged doors (`Doors1`–`Doors33`), `15` dynamically stage-furnished rentable rooms, communal washroom `207`, active kitchen fridge & stoves, lobby reception/overview points, virtual wardrobes, and `93` light memory points.
+- `TBHotel_Furn_*` (`17` server-managed prop classes, `scope = 1`): Non-lootable `HouseNoDestruct` dynamic furniture/carpet/clutter classes spawned and removed automatically by the server per Room Construction Stage (`1–4`) or active Hygiene Defect (`do NOT add to types.xml`).
 
 ## `types.xml` Entry for `TBHotelKit`
 
@@ -24,7 +25,7 @@ Add `TBHotelKit` to your mission `types.xml` with `nominal = 0` if you want it s
 ```
 
 ::: tip Persisting Placed Buildings
-Make sure `storeHouseStateDisabled = 0;` is set in your `serverDZ.cfg`. Placed hotels are also persisted server-side in `TBMods\Config\TBHotel\Hotels\` and respawned automatically on server start if needed.
+Make sure `storeHouseStateDisabled = 0;` is set in your `serverDZ.cfg`. Placed hotels are also persisted server-side in domain-split JSON files under `TBMods\Config\TBHotel\Hotels\<LocationName>\` and respawned automatically on server start if needed.
 :::
 
 ## Optional Central Economy Loot (`mission_ce/`)

@@ -208,9 +208,15 @@ export default defineConfig({
                   { text: 'Types', link: '/TBHotel/Types.md' },
                   {
                     text: 'Configs', collapsed: true, items: [
-                      { text: 'GlobalConfig', link: '/TBHotel/Configs/GlobalConfig.md' },
+                      { text: 'GeneralConfig', link: '/TBHotel/Configs/GeneralConfig.md' },
+                      { text: 'LoggingConfig', link: '/TBHotel/Configs/LoggingConfig.md' },
+                      { text: 'ManagerConfig', link: '/TBHotel/Configs/ManagerConfig.md' },
+                      { text: 'MealsConfig', link: '/TBHotel/Configs/MealsConfig.md' },
+                      { text: 'EventsConfig', link: '/TBHotel/Configs/EventsConfig.md' },
+                      { text: 'MaintenanceConfig', link: '/TBHotel/Configs/MaintenanceConfig.md' },
+                      { text: 'KitchenConfig', link: '/TBHotel/Configs/KitchenConfig.md' },
+                      { text: 'RoomUpgradesConfig', link: '/TBHotel/Configs/RoomUpgradesConfig.md' },
                       { text: 'HotelConfig', link: '/TBHotel/Configs/HotelConfig.md' },
-                      { text: 'Logger', link: '/TBHotel/Configs/Logger.md' },
                     ]
                   }
                 ]

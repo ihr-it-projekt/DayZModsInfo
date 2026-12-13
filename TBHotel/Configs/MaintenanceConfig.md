@@ -1,0 +1,71 @@
+# MaintenanceConfig.json
+
+::: tip
+Active Maintenance defect rules and repair spot definitions are split by domain:
+- **Global Repair Spot & Defect Definitions**: `YourDayZServerProfileFolder\TBMods\Config\TBHotel\MaintenanceConfig.json`
+- **Per-Hotel Maintenance Settings**: `YourDayZServerProfileFolder\TBMods\Config\TBHotel\Hotels\<LocationName>\MaintenanceConfig.json`
+
+Managers and admins inspect active defect invoices in **Tab 8 (Hotel Budget, Taxes & Invoices)** using the **Locate** button (`TBHotelSpotMarkerHud`) and repair spots directly on site (`TBHotelActionPerformMaintenance`).
+:::
+
+## Global `MaintenanceConfig.json`
+
+Defines the `12` built-in repair spot templates mapped to random fault event IDs (`evt_generator` through `evt_neonsign`):
+
+```json lines
+{
+    "version": "1", // Internal version number - do not modify!
+    "maintenanceDefs": [
+        {
+            "eventId": "evt_generator", // Matching EventTemplate ID from EventsConfig.json
+            "spotId": "spot_generator", // Internal maintenance spot identifier
+            "defectBit": 1, // Bitmask flag (see Defect Bitmask Reference below)
+            "localPos": [1.8, 1.1, 8.6], // Hotel-local repair spot coordinates [X, Y, Z]
+            "titleKey": "#TBH_MaintSpot_Generator", // Localized spot name shown in HUD / action prompt
+            "hintKey": "#TBH_MaintHint_Generator", // Localized defect hint / required tool info
+            "acceptedTools": [ // Allowed tool base classes (ItemBase) in hand for on-site repair
+                "Wrench",
+                "PipeWrench",
+                "Screwdriver",
+                "Pliers"
+            ],
+            "optionalConsumables": [ // Optional/required consumable item base classes in inventory
+                "ElectronicRepairKit"
+            ],
+            "requireConsumable": 0, // 1 = Requires at least one matching consumable in inventory, 0 = Tool only
+            "repairSeconds": 10.0, // Base continuous Hold-F repair duration in seconds
+            "toolDamage": 15.0, // Health damage applied to the active tool upon completing repair
+            "selfRepairSavingsPercent": 100 // Default % of the linked invoice waived after self-repair
+        }
+    ]
+}
+```
+
+## Per-Hotel `Hotels/<LocationName>/MaintenanceConfig.json`
+
+```json lines
+{
+    "version": "1", // Internal version number - do not modify!
+    "activeMaintenanceEnabled": 1, // 1 = Link the 12 fault events to active on-site self-repair spots & invoices
+    "realDefectEffectsEnabled": 1, // 1 = Apply real in-world building defects while matching invoices remain unpaid
+    "selfRepairSavingsPercent": 100, // 0..100% invoice amount saved when repaired on-site (100 = full waiver)
+    "repairDurationScale": 1.0 // Multiplier for on-site repair Hold-F duration (e.g. 0.5 = faster, 2.0 = slower)
+}
+```
+
+## Defect Bitmask Reference (`defectBit`)
+
+| Bit | Flag | Linked Event | Active In-World Effect (`realDefectEffectsEnabled = 1`) |
+| --- | --- | --- | --- |
+| `1` | `GENERATOR` | `evt_generator` | Generator exhaust smoke & erratic acoustic hum stutter |
+| `2` | `PLUMBING` | `evt_plumbing` | Dark plumbing drip/burst smoke; disables room bathroom faucet water actions |
+| `4` | `ELECTRIC` | `evt_electric` | Electrical sparks at lobby breaker panel & unstable room lighting flicker |
+| `8` | `HEATING` | `evt_heating` | Radiator steam leak in stairwell/corridor |
+| `16` | `ROOF` | `evt_roof` | Rooftop water seepage/vent steam particles |
+| `32` | `KITCHEN` | `evt_kitchen` | Exhaust/smoke at kitchen appliance spot & suppresses normal cooking pot steam |
+| `64` | `HYGIENE` | `evt_hygiene` | Spawns temporary clutter props (`TBHotel_Furn_RubbleBox` / `RubbleBucket`) in lobby/corridor & displays a hygiene warning banner in the Room Overview |
+| `128` | `WINDOWS` | `evt_windows` | Draft/dust burst particles at damaged corridor glazing |
+| `256` | `LOCKSMITH` | `evt_locksmith` | Locks main front doors (`Doors1`/`Doors2`) from the outside until repaired (inside panic exit remains open!) |
+| `512` | `PEST` | `evt_pest` | Basement/storage swarm particles at supply racks |
+| `1024` | `LAUNDRY` | `evt_laundry` | Laundry utility steam + adds a **+50% surcharge** to daily room cleaning costs |
+| `2048` | `NEONSIGN` | `evt_neonsign` | Rooftop **"ОТЕЛЬ"** sign sparks and switches off completely until repaired |

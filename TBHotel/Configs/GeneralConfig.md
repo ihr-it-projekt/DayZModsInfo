@@ -1,11 +1,12 @@
-# GlobalConfig.json
+# GeneralConfig.json
 
 ::: tip
-File is located in `YourDayZServerProfileFolder\TBMods\Config\TBHotel\GlobalConfig.json`.
-All settings below can also be edited live in-game under **Tab 3 (Global)** and **Tab 4 (Logging)** in the [Admin Menu](../AdminMenu.md).
+File is located in `YourDayZServerProfileFolder\TBMods\Config\TBHotel\GeneralConfig.json`.
+All settings below can also be edited live in-game under **Tab 3 (Global)** in the [Admin Menu](../AdminMenu.md).
+Legacy `GlobalConfig.json` files are automatically split and migrated on server start.
 :::
 
-## Defaults & Server Settings
+## Room Defaults & Anti-Stash Rules
 
 ```json lines
 {
@@ -28,7 +29,7 @@ All settings below can also be edited live in-game under **Tab 3 (Global)** and 
     "defaultPublicLightsMode": 0, // 0 = Automatic dusk/night, 1 = Always on, 2 = Always off
     "defaultExpiryReminderHours": 12, // Notify tenant on login if lease expires within X hours (0 = off)
     "defaultShowTenantNameToOthers": 0, // 0 = Keep tenant names private from non-admin players, 1 = Show names
-    "cronIntervalSeconds": 45, // Interval (seconds, minimum 15) for lease expiry, auto-close, and light updates
+    "cronIntervalSeconds": 45, // Interval (seconds, minimum 15) for lease expiry, auto-close, lights, and economy cron
     "maxPlacementHeightOffset": 15.0, // Maximum vertical +/- adjustment in meters allowed in the Setup Menu
     "blockedContainerBaseClasses": [ // Base item/deployable classes blocked inside rooms when Anti-Stash is active
         "TentBase",
@@ -45,9 +46,12 @@ All settings below can also be edited live in-game under **Tab 3 (Global)** and 
 }
 ```
 
-::: info Logging Fields in `GlobalConfig.json`
-`GlobalConfig.json` also stores all separated Player and Admin logging flags and Discord Webhook URLs. See [Logger.md](./Logger.md) for the complete list of logging properties.
-:::
+## Related Global Domain Configs
+
+- [LoggingConfig.md](./LoggingConfig.md) – Player, Admin & Manager CSV + Discord Webhook logs
+- [ManagerConfig.md](./ManagerConfig.md) – Default & per-hotel manager, tax & daily fee rules
+- [MealsConfig.md](./MealsConfig.md) – Kitchen catering defaults & global ingredient catalog
+- [EventsConfig.md](./EventsConfig.md) – Random event defaults & global event templates
 
 ## Enum Reference
 
