@@ -5,7 +5,7 @@ Active Maintenance defect rules and repair spot definitions are split by domain:
 - **Global Repair Spot & Defect Definitions**: `YourDayZServerProfileFolder\TBMods\Config\TBHotel\MaintenanceConfig.json`
 - **Per-Hotel Maintenance Settings**: `YourDayZServerProfileFolder\TBMods\Config\TBHotel\Hotels\<LocationName>\MaintenanceConfig.json`
 
-Managers and admins inspect active defect invoices in **Tab 8 (Hotel Budget, Taxes & Invoices)** using the **Locate** button (`TBHotelSpotMarkerHud`) and repair spots directly on site (`TBHotelActionPerformMaintenance`). Admins can also edit every defect's accepted tools, required consumables, mandatory toggle, repair duration, tool damage, and savings percentage completely in-game via the **`Items`** button on each maintenance event inside **Tab 10 (Managers & Events)**.
+Managers and admins inspect active defect invoices in **Tab 8 (Hotel Budget, Taxes & Invoices)** using the **Locate** button (`TBHotelSpotMarkerHud`) and repair spots directly on site (`TBHotelActionPerformMaintenance`, playing category-specific vanilla DayZ repair foley audio across `7` `TBH_Repair_*_SoundSet` categories plus a mechanical completion sound). Admins can also edit every defect's accepted tools, required consumables, mandatory toggle, repair duration, tool damage, and savings percentage completely in-game via the **`Items`** button on each maintenance event inside **Tab 10 (Managers & Events)**.
 :::
 
 ## Global `MaintenanceConfig.json`
@@ -58,7 +58,7 @@ Defines the `12` built-in repair spot templates mapped to random fault event IDs
 | `1` | `GENERATOR` | `evt_generator` | Generator exhaust smoke & erratic acoustic hum stutter |
 | `2` | `ELECTRIC` | `evt_electric` | Electrical sparks at lobby breaker panel & unstable room lighting flicker |
 | `4` | `PLUMBING` | `evt_plumbing` | Dark plumbing drip/burst smoke; disables room bathroom faucet water actions |
-| `8` | `HEATING` | `evt_heating` | Radiator steam leak in utility/stairwell |
+| `8` | `HEATING` | `evt_heating` | Radiator steam leak at the 1st-floor east corridor cast-iron radiator (`f1_corr_rad_e`, `localPos [11.50, 4.60, 0.30]`; legacy `util_bench` configs are migrated automatically) |
 | `16` | `ROOF` | `evt_roof` | Rooftop water seepage/HVAC steam particles |
 | `32` | `KITCHEN` | `evt_kitchen` | Exhaust/smoke at kitchen stove spot |
 | `64` | `HYGIENE` | `evt_hygiene` | Spawns temporary clutter props (`TBHotel_Furn_RubbleBox` / `RubbleBucket`) in lobby/corridor & displays a hygiene warning banner in the Room Overview |
@@ -67,3 +67,17 @@ Defines the `12` built-in repair spot templates mapped to random fault event IDs
 | `512` | `FIRESAFETY` | `evt_firesafety` | Smoke/hazard marker at utility fire extinguisher spot |
 | `1024` | `LAUNDRY` | `evt_laundry` | Laundry utility steam + adds a **+50% surcharge** to daily room cleaning costs |
 | `2048` | `NEONSIGN` | `evt_neonsign` | Rooftop **"ОТЕЛЬ"** sign sparks and switches off completely until repaired |
+
+## On-Site Repair Foley Audio
+
+During continuous on-site repairs (`TBHotelActionPerformMaintenance`), the client selects a category-specific `CfgSoundSet` referencing `49` vanilla DayZ studio foley samples (`DZ\sounds\Characters\actions\...`):
+
+| SoundSet | Repair Category | Linked Fault Events |
+| --- | --- | --- |
+| `TBH_Repair_Mechanical_SoundSet` | Wrenches & screwdriver work | `evt_generator`, `evt_kitchen`, `evt_firesafety` (and fallback) |
+| `TBH_Repair_Electrical_SoundSet` | Pliers, screwdriver & battery spark | `evt_electric`, `evt_neonsign`, `evt_laundry` |
+| `TBH_Repair_Plumbing_SoundSet` | Pipe wrench & duct/tire patching | `evt_plumbing`, `evt_heating` |
+| `TBH_Repair_Hammering_SoundSet` | Heavy/light hammer strikes | `evt_roof`, `evt_window` |
+| `TBH_Repair_Cleaning_SoundSet` | Disinfectant spray & scrubbing | `evt_hygiene` |
+| `TBH_Repair_Locksmith_SoundSet` | Lockpicking mechanism work | `evt_locksmith` |
+| `TBH_Repair_Complete_SoundSet` | Final wrench/spark/lock click | Completion one-shot for all maintenance spots |
