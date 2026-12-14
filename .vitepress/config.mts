@@ -216,6 +216,7 @@ export default defineConfig({
                       { text: 'MaintenanceConfig', link: '/TBHotel/Configs/MaintenanceConfig.md' },
                       { text: 'KitchenConfig', link: '/TBHotel/Configs/KitchenConfig.md' },
                       { text: 'RoomUpgradesConfig', link: '/TBHotel/Configs/RoomUpgradesConfig.md' },
+                      { text: 'BuildingUpgradesConfig', link: '/TBHotel/Configs/BuildingUpgradesConfig.md' },
                       { text: 'HotelConfig', link: '/TBHotel/Configs/HotelConfig.md' },
                     ]
                   }

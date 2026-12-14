@@ -4,7 +4,7 @@
 
 - `TBHotelKit`: Placeable admin kit (`inventory_base`, `4x4` item size) used to deploy a new `Land_TB_Hotel` building with mouse-wheel rotation and the post-placement Setup Camera menu.
 - `Land_TB_Hotel`: The custom 3-story hotel building class (`HouseNoDestruct`) containing `33` individually hinged doors (`Doors1`–`Doors33`), `15` dynamically stage-furnished rentable rooms, communal washroom `207`, active kitchen fridge & stoves, lobby reception/overview points, virtual wardrobes, and `93` light memory points.
-- `TBHotel_Furn_*` (`17` server-managed prop classes, `scope = 1`): Non-lootable `HouseNoDestruct` dynamic furniture/carpet/clutter classes spawned and removed automatically by the server per Room Construction Stage (`1–4`) or active Hygiene Defect (`do NOT add to types.xml`).
+- `TBHotel_Furn_*` (`19` server-managed prop classes, `scope = 1`): Non-lootable `HouseNoDestruct` dynamic furniture/carpet/antenna/clutter classes (including `TBHotel_Furn_RoofAntenna`) spawned and removed automatically by the server per Room Construction Stage (`1–4`), Building Infrastructure Upgrade (`ANTENNA`, `ROOF_LOUNGE`), or active Hygiene Defect (`do NOT add to types.xml`).
 
 ## `types.xml` Entry for `TBHotelKit`
 

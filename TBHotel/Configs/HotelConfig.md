@@ -9,6 +9,7 @@ Each placed hotel stores its configuration inside a dedicated folder named after
 - **Kitchen Catering & Menus**: `Hotels\<LocationName>\MealsConfig.json` → see [MealsConfig.md](./MealsConfig.md)
 - **Active Kitchen Fridge & Warm Buffet**: `Hotels\<LocationName>\KitchenConfig.json` → see [KitchenConfig.md](./KitchenConfig.md)
 - **Room Construction Stages & Upgrades**: `Hotels\<LocationName>\RoomUpgradesConfig.json` → see [RoomUpgradesConfig.md](./RoomUpgradesConfig.md)
+- **Hotel Infrastructure Upgrades**: `Hotels\<LocationName>\BuildingUpgradesConfig.json` → see [BuildingUpgradesConfig.md](./BuildingUpgradesConfig.md)
 - **Reception NPC & Voice**: `Hotels\<LocationName>\NPCConfig.json`
 - **All 15 Room Configs**: `Hotels\<LocationName>\RoomsConfig.json`
 - **Runtime Leases & State**: `TBMods\Data\TBHotel\Hotels\<LocationName>.json`
@@ -56,6 +57,10 @@ When a hotel is created for the first time, rooms inherit your [GeneralConfig.js
 ```
 
 ## `NPCConfig.json`
+
+::: tip In-Game Set NPC Mode
+Instead of manually editing `localPos` and `localYaw`, admins and managers can click **Set NPC Mode** inside **Tab 5 (Reception NPC)**, walk to the desired spot in the hotel, look in the direction the NPC should face, and press **F (`Place NPC Here`)** — this saves `localPos`, `localYaw`, and `enabled = 1` automatically without altering outfits or voice settings.
+:::
 
 ```json lines
 {

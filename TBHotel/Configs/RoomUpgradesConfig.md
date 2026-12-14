@@ -5,7 +5,7 @@ Room Construction Stages (`0–4`), dynamic furniture unlocks, and material requ
 - **Global Stage Definitions & Materials**: `YourDayZServerProfileFolder\TBMods\Config\TBHotel\RoomUpgradesConfig.json`
 - **Per-Hotel Upgrade Policy & Starter Rooms**: `YourDayZServerProfileFolder\TBMods\Config\TBHotel\Hotels\<LocationName>\RoomUpgradesConfig.json`
 
-Admins can toggle `Room Upgrade Mode` & checkout reset in **Tab 2 (Hotel Settings)** and live-set any room's stage (`- Stage` / `+ Stage`) in **Tab 1 (Rooms & Floor Plan)**.
+Admins can toggle `Room Upgrade Mode` & checkout reset in **Tab 2 (Hotel Settings)** and live-set any room's stage (`- Stage` / `+ Stage`) in **Tab 1 (Rooms & Floor Plan)**. Delivering materials and completing upgrades recursively scan the upgrading player's full inventory (hands, clothing, backpack, and nested cargo — plus Hotel Material Storage for managers), automatically deducting any remaining required items upon completion.
 :::
 
 ## Global `RoomUpgradesConfig.json`
@@ -19,15 +19,15 @@ Defines construction stage titles, upgrade money costs, required building materi
         {
             "stage": 1, // Target stage (1 = Basic Room, 2 = Comfort Room, 3 = Premium Room, 4 = Luxury Suite)
             "titleKey": "#TBH_Stage1Name", // Localized stage title
-            "moneyCost": 250, // Monetary upgrade fee (charged from Hotel Budget or upgrading player)
+            "moneyCost": 500, // Monetary upgrade fee (charged from Hotel Budget or upgrading player)
             "bonusStorageSlots": 0, // Additive virtual wardrobe slots unlocked at this stage
             "bonusRoommates": 0, // Additive Guest Pass slots unlocked at this stage
             "unlocksDimmer": 0, // 1 = Unlocks dim nightlight mode in TBHotelLightMenu (default enabled at Stage 2+)
             "unlocksAutoClose": 0, // 1 = Unlocks per-room Door Auto-Close toggle (default enabled at Stage 3+)
             "unlocksDnd": 0, // 1 = Unlocks Do Not Disturb (DND) status toggle (default enabled at Stage 3+)
             "unlocksChocolate": 0, // 1 = Enables Welcome Chocolate pillow spawn on booking (default enabled at Stage 3+)
-            "materials": [ // Building materials delivered into the room's upgrade buffer before completing the stage
-                { "className": "WoodenPlank", "count": 4 },
+            "materials": [ // Building materials delivered into the room's upgrade buffer or pulled directly from player inventory on completion
+                { "className": "WoodenPlank", "count": 8 },
                 { "className": "Nail", "count": 20 }
             ]
         }
