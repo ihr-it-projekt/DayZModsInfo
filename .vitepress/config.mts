@@ -268,6 +268,12 @@ export default defineConfig({
                 ]
               },
               {
+                text: 'Motorcycles', link: '/TBMotorcycles/Readme.md', collapsed: true, items: [
+                  { text: 'Vehicles', link: '/TBMotorcycles/Vehicles.md' },
+                  { text: 'Types', link: '/TBMotorcycles/Types.md' },
+                ]
+              },
+              {
                 text: 'RealEstate', link: '/RealEstate/Readme.md', collapsed: true, items: [
                   { text: 'GlobalRaidConfig', link: '/RealEstate/Configs/GlobalRaidConfig.md' },
                   { text: 'house', link: '/RealEstate/Configs/house.md' },

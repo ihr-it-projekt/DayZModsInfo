@@ -48,6 +48,11 @@ Advanced car dealership system with configurable vehicles and pricing.
 - **Configs**: Car configurations, dealer points, price items
 - **Tools**: Config editor available
 
+#### [TBMotorcycles](TBMotorcycles/Readme.md)
+Custom motorcycle, trike, and sci-fi hoverbike pack (`9` families, `36` variants) built natively on DayZ `1.30+` `MotorbikeScript`.
+- **Features**: 9 vehicle families incl. Hoverbike V-74 (Digital Glass HUD & Thruster Jump), live 3D dual gauges & persistent 7-digit odometer, flip-up seat cargo (`48–150` slots), custom engine/horn soundsets
+- **Configs**: `types.xml` (`68` classes: `36` vehicles + `32` wheels)
+
 ### ⚔️ Combat & Events
 
 #### [TBWarParty](TBWarParty/Readme.md)
