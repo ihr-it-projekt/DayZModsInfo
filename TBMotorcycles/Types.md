@@ -1,6 +1,6 @@
 # Types
 
-The mod package includes a complete ready-to-use `types.xml` with **68 entries**: `36` vehicle variants and `32` intact + ruined wheel classes.
+The mod package includes a complete ready-to-use `Extra/types.xml` with **68 entries**: `36` vehicle variants and `32` intact + ruined wheel classes.
 
 ## Vehicles (`36` Classes)
 
@@ -33,7 +33,7 @@ Each wheeled motorcycle family uses dedicated front and rear wheels (`_Wheel_Fro
 
 *(Ruined counterparts append `_Ruined` to each class name above and are included in `types.xml` with `nominal = 0`.)*
 
-::: warning Do Not Add Internal Axle or Repulsor Classes to Loot
+::: warning Do Not Add Internal Axle or Hover Drive Classes to Loot
 The hidden physics parts listed below are spawned, locked (`CanReleaseAttachment = false`), and hidden from inventory slots automatically by `TBMotorcyclesServer`. **Do NOT add them to loot spawns or trader catalogs:**
 - `TB_Motorcycles_Trike_DriveAxle` / `_Ruined`
 - `TB_Motorcycles_Trike_WL_DriveAxle` / `_Ruined`
@@ -51,7 +51,7 @@ Every vehicle requires standard vanilla DayZ parts to start and light the road:
 
 ## Example `types.xml` & `cfgspawnabletypes.xml`
 
-The included `types.xml` ships with `nominal = 0` so you can either adjust `nominal`/`restock` values for CE world spawns or keep them at `0` for trader / spawner-only servers:
+The included `Extra/types.xml` ships with `nominal = 0` so you can either adjust `nominal`/`restock` values for CE world spawns or keep them at `0` for trader / spawner-only servers:
 
 ```xml
 <type name="TB_Motorcycles_Classic50_Cherry">
@@ -87,3 +87,5 @@ Example `cfgspawnabletypes.xml` entry to spawn a complete Classic 50 or Trike vi
     </attachments>
 </type>
 ```
+
+> **Trike & Hoverbike note:** Trikes mount two rear wheels (`_Wheel_Rear` for both `RearLeft` and `RearRight` slots), while internal drive axles and Hoverbike V-74 hover drive units are attached automatically by `TBMotorcyclesServer`.
